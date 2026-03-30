@@ -9,7 +9,7 @@ class TransactionsProvider with ChangeNotifier {
 
   void addTransaction(String category, double amount, DateTime date) {
     final newTransaction = Transaction(
-      id: DateTime.now().toString()
+      id: DateTime.now().toString(),
       category: category,
       amount: amount,
       date: date,
